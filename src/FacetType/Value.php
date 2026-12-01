@@ -111,14 +111,13 @@ class Value implements FacetTypeInterface
         $values->setName('values');
         $values->setOptions([
             'label' => 'Values', // @translate
-            'info' => $view->translate('
-            <p>Enter the values, separated by new lines. The format of each value depends on the query type:</p>
-            <ul>
-                <li>"Is exactly": enter a value that is an exact match to the property value.</li>
-                <li>"Contains": enter a value that matches any part of the property value.</li>
-                <li>"Is resource with ID": enter the resource ID followed by any value (usually the resource title), separated by a single space.</li>
-                <li>"Has any value": enter the property ID followed by any value (usually the property label), separated by a single space.</li>
-            </ul>'),
+            'info' => $view->translate('<p>Enter the values, separated by new lines. The format of each value depends on the query type:</p>
+<ul>
+<li>"Is exactly": enter a value that is an exact match to the property value.</li>
+<li>"Contains": enter a value that matches any part of the property value.</li>
+<li>"Is resource with ID": enter the resource ID followed by any value (usually the resource title), separated by a single space.</li>
+<li>"Has any value": enter the property ID followed by any value (usually the property label), separated by a single space.</li>
+</ul>'),
             'escape_info' => false,
         ]);
         $values->setAttributes([

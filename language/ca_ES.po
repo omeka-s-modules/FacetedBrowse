@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025
+# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 10:37-0400\n"
+"POT-Creation-Date: 2026-12-01 12:35-0500\n"
 "PO-Revision-Date: 2021-04-26 01:55+0000\n"
-"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025\n"
+"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2026\n"
 "Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,17 +23,19 @@ msgstr ""
 
 #: src/Controller/SiteAdmin/CategoryController.php:271
 msgid "Cannot show all. The page could not be found."
-msgstr ""
+msgstr "No es poden mostrar tots els elements. No s'ha trobat la pàgina."
 
 #: src/Controller/SiteAdmin/CategoryController.php:279
 msgid "Cannot show all. Unknown facet type."
-msgstr ""
+msgstr "No es poden mostrar tots els elements. Tipus de faceta desconegut."
 
 #: src/Controller/SiteAdmin/CategoryController.php:287
 #: view/faceted-browse/site-admin/category/show-all.phtml:54
 msgid ""
 "Cannot show all. The module providing this facet type needs to be updated."
 msgstr ""
+"No es poden mostrar tots els elements. Cal actualitzar el mòdul que "
+"proporciona aquest tipus de faceta."
 
 #: src/Controller/SiteAdmin/CategoryController.php:309
 #, php-format
@@ -41,6 +43,8 @@ msgid ""
 "Cannot show all. The \"%s\" facet type returned a row without a label or "
 "count."
 msgstr ""
+"No es poden mostrar tots els elements. El tipus de faceta \"%s\" ha retornat"
+" una fila sense etiqueta o recompte."
 
 #: src/Controller/SiteAdmin/PageController.php:87
 msgid "Add it to site navigation?"
@@ -48,44 +52,42 @@ msgstr "Ho voleu afegir a la navegació del lloc?"
 
 #: src/FacetType/Value.php:114
 msgid ""
-"\n"
-"            <p>Enter the values, separated by new lines. The format of each value depends on the query type:</p>\n"
-"            <ul>\n"
-"                <li>\"Is exactly\": enter a value that is an exact match to the property value.</li>\n"
-"                <li>\"Contains\": enter a value that matches any part of the property value.</li>\n"
-"                <li>\"Is resource with ID\": enter the resource ID followed by any value (usually the resource title), separated by a single space.</li>\n"
-"                <li>\"Has any value\": enter the property ID followed by any value (usually the property label), separated by a single space.</li>\n"
-"            </ul>"
+"<p>Enter the values, separated by new lines. The format of each value depends on the query type:</p>\n"
+"<ul>\n"
+"<li>\"Is exactly\": enter a value that is an exact match to the property value.</li>\n"
+"<li>\"Contains\": enter a value that matches any part of the property value.</li>\n"
+"<li>\"Is resource with ID\": enter the resource ID followed by any value (usually the resource title), separated by a single space.</li>\n"
+"<li>\"Has any value\": enter the property ID followed by any value (usually the property label), separated by a single space.</li>\n"
+"</ul>"
 msgstr ""
-"\n"
-"            <p>Introduïu els valors, separats per salts de línia. El format de cada valor depèn del tipus de consulta:</p>\n"
-"            <ul>\n"
-"                <li>\"És exactament\": introduïu un valor que coincideixi exactament amb el valor de la propietat.</li>\n"
-"                <li>\"Conté\": introduïu un valor que coincideixi amb qualsevol part del valor de la propietat.</li>\n"
-"                <li>\"És un recurs amb ID\": introduïu l'ID del recurs seguit de qualsevol valor (normalment el títol del recurs), separat per un sol espai.</li>\n"
-"                <li>\"Té algun valor\": introduïu l'ID de la propietat seguit de qualsevol valor (normalment l'etiqueta de la propietat), separat per un sol espai.</li>\n"
-"            </ul>"
+"<p>Introduïu els valors, separats per salts de línia. El format de cada valor depèn del tipus de consulta:</p>\n"
+"<ul>\n"
+"<li>\"És exactament\": introduïu un valor que coincideixi exactament amb el valor de la propietat.</li>\n"
+"<li>\"Conté\": introduïu un valor que coincideixi amb qualsevol part del valor de la propietat.</li>\n"
+"<li>\"És un recurs amb ID\": introduïu l'ID del recurs seguit de qualsevol valor (normalment el títol del recurs), separat per un sol espai.</li>\n"
+"<li>\"Té algun valor\": introduïu l'ID de la propietat seguit de qualsevol valor (normalment l'etiqueta de la propietat), separat per un sol espai.</li>\n"
+"</ul>"
 
 #: view-overrides/common/search-form.phtml:24
 msgid "Enter a search term"
-msgstr ""
+msgstr "Introduïu un terme de cerca"
 
 #: view/common/faceted-browse/facet-data-form/item-set.phtml:5
 msgid "Show available item sets"
-msgstr ""
+msgstr "Mostra els conjunts de recursos disponibles"
 
 #: view/common/faceted-browse/facet-data-form/resource-class.phtml:5
 msgid "Show available classes"
-msgstr ""
+msgstr "Mostra les classes disponibles"
 
 #: view/common/faceted-browse/facet-data-form/resource-template.phtml:5
 msgid "Show available templates"
-msgstr ""
+msgstr "Mostra les plantilles disponibles"
 
 #: view/common/faceted-browse/facet-data-form/value.phtml:7
 #: view/faceted-browse/site-admin/category/show-all.phtml:19
 msgid "Show available values"
-msgstr ""
+msgstr "Mostra els valors disponibles"
 
 #: view/common/faceted-browse/facet-render/item-set.phtml:34
 #: view/common/faceted-browse/facet-render/resource-class.phtml:34
