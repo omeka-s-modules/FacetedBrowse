@@ -44,44 +44,44 @@ ALTER TABLE faceted_browse_page ADD CONSTRAINT FK_96A2980DF6BD1646 FOREIGN KEY (
 ALTER TABLE faceted_browse_facet ADD CONSTRAINT FK_13E44E7312469DE2 FOREIGN KEY (category_id) REFERENCES faceted_browse_category (id) ON DELETE CASCADE;
 SQL;
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec($sql);
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement($sql);
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function uninstall(ServiceLocatorInterface $services)
     {
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec('DROP TABLE IF EXISTS faceted_browse_category;');
-        $conn->exec('DROP TABLE IF EXISTS faceted_browse_column;');
-        $conn->exec('DROP TABLE IF EXISTS faceted_browse_page;');
-        $conn->exec('DROP TABLE IF EXISTS faceted_browse_facet;');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement('DROP TABLE IF EXISTS faceted_browse_category;');
+        $conn->executeStatement('DROP TABLE IF EXISTS faceted_browse_column;');
+        $conn->executeStatement('DROP TABLE IF EXISTS faceted_browse_page;');
+        $conn->executeStatement('DROP TABLE IF EXISTS faceted_browse_facet;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function upgrade($oldVersion, $newVersion, ServiceLocatorInterface $services)
     {
         $conn = $services->get('Omeka\Connection');
         if (Comparator::lessThan($oldVersion, '1.3.0')) {
-            $conn->exec('ALTER TABLE faceted_browse_column ADD exclude_sort_by TINYINT(1) NOT NULL AFTER type');
+            $conn->executeStatement('ALTER TABLE faceted_browse_column ADD exclude_sort_by TINYINT(1) NOT NULL AFTER type');
         }
         if (Comparator::lessThan($oldVersion, '1.4.0')) {
-            $conn->exec('ALTER TABLE faceted_browse_category ADD sort_by VARCHAR(255) DEFAULT NULL AFTER query');
-            $conn->exec('ALTER TABLE faceted_browse_category ADD sort_order VARCHAR(255) DEFAULT NULL AFTER sort_by');
+            $conn->executeStatement('ALTER TABLE faceted_browse_category ADD sort_by VARCHAR(255) DEFAULT NULL AFTER query');
+            $conn->executeStatement('ALTER TABLE faceted_browse_category ADD sort_order VARCHAR(255) DEFAULT NULL AFTER sort_by');
         }
         if (Comparator::lessThan($oldVersion, '1.5.0')) {
-            $conn->exec('ALTER TABLE faceted_browse_category ADD user_text LONGTEXT DEFAULT NULL');
+            $conn->executeStatement('ALTER TABLE faceted_browse_category ADD user_text LONGTEXT DEFAULT NULL');
         }
         if (Comparator::lessThan($oldVersion, '1.5.1')) {
-            $conn->exec('ALTER TABLE faceted_browse_category CHANGE user_text helper_text LONGTEXT DEFAULT NULL');
-            $conn->exec('ALTER TABLE faceted_browse_category ADD helper_text_button_label VARCHAR(255) DEFAULT NULL AFTER helper_text');
+            $conn->executeStatement('ALTER TABLE faceted_browse_category CHANGE user_text helper_text LONGTEXT DEFAULT NULL');
+            $conn->executeStatement('ALTER TABLE faceted_browse_category ADD helper_text_button_label VARCHAR(255) DEFAULT NULL AFTER helper_text');
         }
         if (Comparator::lessThan($oldVersion, '1.6.0-alpha')) {
-            $conn->exec('ALTER TABLE faceted_browse_category ADD value_facet_mode VARCHAR(255) DEFAULT NULL AFTER helper_text_button_label');
+            $conn->executeStatement('ALTER TABLE faceted_browse_category ADD value_facet_mode VARCHAR(255) DEFAULT NULL AFTER helper_text_button_label');
         }
         if (Comparator::lessThan($oldVersion, '1.9.0')) {
-            $conn->exec('ALTER TABLE faceted_browse_page ADD thumbnail_type VARCHAR(255) DEFAULT NULL AFTER resource_type');
+            $conn->executeStatement('ALTER TABLE faceted_browse_page ADD thumbnail_type VARCHAR(255) DEFAULT NULL AFTER resource_type');
         }
     }
 
