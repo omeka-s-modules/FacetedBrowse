@@ -90,7 +90,9 @@ class FacetedBrowseCategoryAdapter extends AbstractEntityAdapter
             $entity->setSortOrder($request->getValue('o-module-faceted_browse:sort_order'));
         }
         if ($this->shouldHydrate($request, 'o-module-faceted_browse:helper_text')) {
-            $entity->setHelperText($request->getValue('o-module-faceted_browse:helper_text'));
+            $helperText = $request->getValue('o-module-faceted_browse:helper_text');
+            $helperText = $this->getServiceLocator()->get('Omeka\HtmlPurifier')->purify($helperText);
+            $entity->setHelperText($helperText);
         }
         if ($this->shouldHydrate($request, 'o-module-faceted_browse:helper_text_button_label')) {
             $entity->setHelperTextButtonLabel($request->getValue('o-module-faceted_browse:helper_text_button_label'));
