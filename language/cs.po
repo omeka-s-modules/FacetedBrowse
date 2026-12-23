@@ -1,0 +1,704 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 18:06-0500\n"
+"PO-Revision-Date: 2021-04-26 01:55+0000\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
+"Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+#: src/Controller/SiteAdmin/CategoryController.php:271
+msgid "Cannot show all. The page could not be found."
+msgstr "Nelze zobrazit vše. Stránka nebyla nalezena."
+
+#: src/Controller/SiteAdmin/CategoryController.php:279
+msgid "Cannot show all. Unknown facet type."
+msgstr "Nelze zobrazit vše. Neznámý typ fazety."
+
+#: src/Controller/SiteAdmin/CategoryController.php:287
+#: view/faceted-browse/site-admin/category/show-all.phtml:54
+msgid ""
+"Cannot show all. The module providing this facet type needs to be updated."
+msgstr ""
+"Nelze zobrazit vše. Modul poskytující tento typ fazety vyžaduje aktualizaci."
+
+#: src/Controller/SiteAdmin/CategoryController.php:309
+#, php-format
+msgid ""
+"Cannot show all. The \"%s\" facet type returned a row without a label or "
+"count."
+msgstr ""
+"Nelze zobrazit vše. Typ fazety „%s“ vrátil řádek bez popisku nebo počtu."
+
+#: src/Controller/SiteAdmin/PageController.php:87
+msgid "Add it to site navigation?"
+msgstr "Přidat do navigace webu?"
+
+#: src/FacetType/Value.php:114
+msgid ""
+"<p>Enter the values, separated by new lines. The format of each value depends on the query type:</p>\n"
+"<ul>\n"
+"<li>\"Is exactly\": enter a value that is an exact match to the property value.</li>\n"
+"<li>\"Contains\": enter a value that matches any part of the property value.</li>\n"
+"<li>\"Is resource with ID\": enter the resource ID followed by any value (usually the resource title), separated by a single space.</li>\n"
+"<li>\"Has any value\": enter the property ID followed by any value (usually the property label), separated by a single space.</li>\n"
+"</ul>"
+msgstr ""
+"<p>Zadejte hodnoty oddělené novým řádkem. Formát každé hodnoty závisí na typu dotazu:</p>\n"
+"<ul>\n"
+"<li>„Je přesně“: zadejte hodnotu, která se přesně shoduje s hodnotou vlastnosti.</li>\n"
+"<li>„Obsahuje“: zadejte hodnotu, která odpovídá libovolné části hodnoty vlastnosti.</li>\n"
+"<li>„Je zdroj s ID“: zadejte ID zdroje následované libovolnou hodnotou (obvykle názvem zdroje), oddělené jednou mezerou.</li>\n"
+"<li>„Má libovolnou hodnotu“: zadejte ID vlastnosti následované libovolnou hodnotou (obvykle popiskem vlastnosti), oddělené jednou mezerou.</li>\n"
+"</ul>"
+
+#: view-overrides/common/search-form.phtml:24
+msgid "Enter a search term"
+msgstr "Zadejte hledaný výraz"
+
+#: view/common/faceted-browse/facet-data-form/item-set.phtml:5
+msgid "Show available item sets"
+msgstr "Zobrazit dostupné sady položek"
+
+#: view/common/faceted-browse/facet-data-form/resource-class.phtml:5
+msgid "Show available classes"
+msgstr "Zobrazit dostupné třídy"
+
+#: view/common/faceted-browse/facet-data-form/resource-template.phtml:5
+msgid "Show available templates"
+msgstr "Zobrazit dostupné šablony"
+
+#: view/common/faceted-browse/facet-data-form/value.phtml:7
+#: view/faceted-browse/site-admin/category/show-all.phtml:19
+msgid "Show available values"
+msgstr "Zobrazit dostupné hodnoty"
+
+#: view/common/faceted-browse/facet-render/item-set.phtml:34
+#: view/common/faceted-browse/facet-render/resource-class.phtml:34
+#: view/common/faceted-browse/facet-render/resource-template.phtml:34
+#: view/common/faceted-browse/facet-render/value.phtml:47
+msgid "See more"
+msgstr "Zobrazit více"
+
+#: view/common/faceted-browse/facet-render/item-set.phtml:35
+#: view/common/faceted-browse/facet-render/resource-class.phtml:35
+#: view/common/faceted-browse/facet-render/resource-template.phtml:35
+#: view/common/faceted-browse/facet-render/value.phtml:48
+msgid "See less"
+msgstr "Zobrazit méně"
+
+#: view/common/faceted-browse/navigation-link-form/faceted-browse.phtml:9
+msgid "Select a page"
+msgstr "Vyberte stránku"
+
+#: view/faceted-browse/site-admin/category/column-form.phtml:6
+msgid "Configure column"
+msgstr "Nastavit sloupec"
+
+#: view/faceted-browse/site-admin/category/facet-form.phtml:7
+msgid "Configure facet"
+msgstr "Nastavit fazetu"
+
+#: view/faceted-browse/site-admin/category/facet-form.phtml:10
+msgid "Facet type"
+msgstr "Typ fazety"
+
+#: view/faceted-browse/site-admin/category/facet-row.phtml:12
+msgid "Edit facet"
+msgstr "Upravit fazetu"
+
+#: view/faceted-browse/site-admin/category/facet-row.phtml:16
+msgid "Remove facet"
+msgstr "Odstranit fazetu"
+
+#: view/faceted-browse/site-admin/category/facet-row.phtml:20
+msgid "Restore facet"
+msgstr "Obnovit fazetu"
+
+#: view/faceted-browse/site-admin/category/form.phtml:19
+msgid "Edit Category"
+msgstr "Upravit kategorii"
+
+#: view/faceted-browse/site-admin/category/form.phtml:19
+#: view/faceted-browse/site-admin/category/form.phtml:21
+#: view/faceted-browse/site-admin/page/browse.phtml:7
+#: view/faceted-browse/site-admin/page/form.phtml:14
+#: view/faceted-browse/site-admin/page/form.phtml:16
+msgid "Faceted Browse"
+msgstr "Fazetové prohlížení"
+
+#: view/faceted-browse/site-admin/category/form.phtml:21
+msgid "Add Category"
+msgstr "Přidat kategorii"
+
+#: view/faceted-browse/site-admin/category/form.phtml:34
+#: view/faceted-browse/site-admin/page/form.phtml:29
+msgid "Save and&hellip;"
+msgstr "Uložit a&hellip;"
+
+#: view/faceted-browse/site-admin/category/form.phtml:36
+msgid "Return to page"
+msgstr "Vrátit se na stránku"
+
+#: view/faceted-browse/site-admin/category/form.phtml:37
+msgid "Stay on this category"
+msgstr "Zůstat na této kategorii"
+
+#: view/faceted-browse/site-admin/category/form.phtml:45
+#: view/faceted-browse/site-admin/page/form.phtml:40
+msgid "Page edit"
+msgstr "Úprava stránky"
+
+#: view/faceted-browse/site-admin/category/form.phtml:47
+msgid "Category edit"
+msgstr "Úprava kategorie"
+
+#: view/faceted-browse/site-admin/category/form.phtml:47
+msgid "Category add"
+msgstr "Přidání kategorie"
+
+#: view/faceted-browse/site-admin/category/form.phtml:65
+msgid "Facets"
+msgstr "Fazety"
+
+#: view/faceted-browse/site-admin/category/show-all-table.phtml:23
+msgid "Add all"
+msgstr "Přidat vše"
+
+#: view/faceted-browse/site-admin/category/show-all-table.phtml:29
+#: view/faceted-browse/site-admin/category/show-all-table.phtml:35
+msgid "Available"
+msgstr "Dostupné"
+
+#: view/faceted-browse/site-admin/category/show-all-table.phtml:32
+#: view/faceted-browse/site-admin/category/show-all-table.phtml:36
+msgid "Count"
+msgstr "Počet"
+
+#: view/faceted-browse/site-admin/category/show-all-table.phtml:50
+#: view/faceted-browse/site/page/browse.phtml:9
+msgid "There are no results."
+msgstr "Nebyly nalezeny žádné výsledky."
+
+#: view/faceted-browse/site-admin/page/browse.phtml:23
+msgid "Date created"
+msgstr "Datum vytvoření"
+
+#: view/faceted-browse/site-admin/page/browse.phtml:77
+#, php-format
+msgid "No pages found. %s"
+msgstr "Nebyly nalezeny žádné stránky. %s"
+
+#: view/faceted-browse/site-admin/page/browse.phtml:78
+msgid "Add a new page."
+msgstr "Přidejte novou stránku."
+
+#: view/faceted-browse/site-admin/page/browse.phtml:81
+msgid "No pages found."
+msgstr "Nebyly nalezeny žádné stránky."
+
+#: view/faceted-browse/site-admin/page/category-row.phtml:15
+msgid "Edit category"
+msgstr "Upravit kategorii"
+
+#: view/faceted-browse/site-admin/page/form.phtml:14
+msgid "Edit Page"
+msgstr "Upravit stránku"
+
+#: view/faceted-browse/site-admin/page/form.phtml:16
+msgid "Add Page"
+msgstr "Přidat stránku"
+
+#: view/faceted-browse/site-admin/page/form.phtml:31
+msgid "Return to pages"
+msgstr "Vrátit se na seznam stránek"
+
+#: view/faceted-browse/site-admin/page/form.phtml:32
+msgid "Stay on this page"
+msgstr "Zůstat na této stránce"
+
+#: view/faceted-browse/site-admin/page/form.phtml:40
+msgid "Page add"
+msgstr "Přidání stránky"
+
+#: view/faceted-browse/site-admin/page/form.phtml:51
+msgid "Categories"
+msgstr "Kategorie"
+
+#: view/faceted-browse/site-admin/page/form.phtml:52
+msgid "Add category"
+msgstr "Přidat kategorii"
+
+#: view/faceted-browse/site/page/browse.phtml:3
+msgid "Copy permalink"
+msgstr "Kopírovat trvalý odkaz"
+
+#: view/faceted-browse/site/page/browse.phtml:3
+msgid "Copied!"
+msgstr "Zkopírováno!"
+
+#: view/faceted-browse/site/page/categories.phtml:19
+msgid "There are no categories to browse."
+msgstr "Nejsou k dispozici žádné kategorie k prohlížení."
+
+#: view/faceted-browse/site/page/facets.phtml:4
+msgid "Back"
+msgstr "Zpět"
+
+#: view/faceted-browse/site/page/facets.phtml:14
+msgid "Instructions"
+msgstr "Pokyny"
+
+#: view/faceted-browse/site/page/page.phtml:24
+#: view/faceted-browse/site/page/page.phtml:25
+msgid "Filters"
+msgstr "Filtry"
+
+#: src/ColumnType/ItemSet.php:44
+msgid "Max item sets"
+msgstr "Maximální počet sad položek"
+
+#: src/ColumnType/ItemSet.php:45
+msgid ""
+"Enter the maximum number of item sets to display. Set to blank to display "
+"all item sets."
+msgstr ""
+"Zadejte maximální počet sad položek k zobrazení. Ponechte prázdné pro "
+"zobrazení všech sad položek."
+
+#: src/ColumnType/Unknown.php:45
+msgid "Unknown column type"
+msgstr "Neznámý typ sloupce"
+
+#: src/ColumnType/Title.php:20
+msgid "Title (link to resource)"
+msgstr "Název (odkaz na zdroj)"
+
+#: src/ColumnType/Value.php:52
+msgid "Select a property…"
+msgstr "Vyberte vlastnost…"
+
+#: src/Api/Adapter/FacetedBrowsePageAdapter.php:51
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:57
+msgid "A site must have an ID"
+msgstr "Web musí mít ID"
+
+#: src/Api/Adapter/FacetedBrowsePageAdapter.php:97
+msgid "A page must have a site"
+msgstr "Stránka musí mít přiřazený web"
+
+#: src/Api/Adapter/FacetedBrowsePageAdapter.php:100
+msgid "A page must have a title"
+msgstr "Stránka musí mít název"
+
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:171
+msgid "A category must have a site"
+msgstr "Kategorie musí mít přiřazený web"
+
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:174
+msgid "A category must have a name"
+msgstr "Kategorie musí mít název"
+
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:177
+msgid "A category must have a query"
+msgstr "Kategorie musí mít dotaz"
+
+#: src/FacetType/ItemSet.php:51 src/FacetType/ResourceTemplate.php:51
+#: src/FacetType/ResourceClass.php:51 src/FacetType/Value.php:83
+msgid "Select type"
+msgstr "Typ výběru"
+
+#: src/FacetType/ItemSet.php:52
+msgid ""
+"Select the select type. For the \"single\" select type, users may choose "
+"only one item set at a time via a list or dropdown menu. For the "
+"\"multiple\" select type, users may choose any number of item sets at a time"
+" via a list."
+msgstr ""
+"Vyberte typ výběru. U typu „jednotlivý“ mohou uživatelé zvolit vždy jen "
+"jednu sadu položek ze seznamu nebo rozbalovací nabídky. U typu „vícenásobný“"
+" mohou uživatelé zvolit libovolný počet sad položek najednou ze seznamu."
+
+#: src/FacetType/ItemSet.php:54 src/FacetType/ResourceTemplate.php:54
+#: src/FacetType/ResourceClass.php:54 src/FacetType/Value.php:86
+msgid "Single (list)"
+msgstr "Jednotlivý (seznam)"
+
+#: src/FacetType/ItemSet.php:55 src/FacetType/ResourceTemplate.php:55
+#: src/FacetType/ResourceClass.php:55 src/FacetType/Value.php:87
+msgid "Multiple (list)"
+msgstr "Vícenásobný (seznam)"
+
+#: src/FacetType/ItemSet.php:56 src/FacetType/ResourceTemplate.php:56
+#: src/FacetType/ResourceClass.php:56 src/FacetType/Value.php:88
+msgid "Single (dropdown menu)"
+msgstr "Jednotlivý (rozbalovací nabídka)"
+
+#: src/FacetType/ItemSet.php:67
+msgid "Truncate item sets"
+msgstr "Zkrátit seznam sad položek"
+
+#: src/FacetType/ItemSet.php:68
+msgid ""
+"Enter the number of item sets to show on the select list when the page first"
+" loads. If the number of item sets exceeds this number, the remainder will "
+"be hidden until the user clicks to show more. Enter nothing to show the "
+"entire list at all times."
+msgstr ""
+"Zadejte počet sad položek, které se zobrazí v seznamu výběru při prvním "
+"načtení stránky. Pokud počet sad položek tuto hodnotu překročí, zbytek bude "
+"skryt, dokud uživatel neklikne na zobrazení dalších. Ponechte prázdné, "
+"chcete-li vždy zobrazit celý seznam."
+
+#: src/FacetType/ItemSet.php:86
+msgid "Select item sets…"
+msgstr "Vyberte sady položek…"
+
+#: src/FacetType/Unknown.php:44
+msgid "Unknown facet type"
+msgstr "Neznámý typ fazety"
+
+#: src/FacetType/Unknown.php:54
+msgid "Unknown facet data"
+msgstr "Neznámá data fazety"
+
+#: src/FacetType/ResourceTemplate.php:52
+msgid ""
+"Select the select type. For the \"single\" select type, users may choose "
+"only one template at a time via a list or dropdown menu. For the "
+"\"multiple\" select type, users may choose any number of templates at a time"
+" via a list."
+msgstr ""
+"Vyberte typ výběru. U typu „jednotlivý“ mohou uživatelé zvolit vždy jen "
+"jednu šablonu ze seznamu nebo rozbalovací nabídky. U typu „vícenásobný“ "
+"mohou uživatelé zvolit libovolný počet šablon najednou ze seznamu."
+
+#: src/FacetType/ResourceTemplate.php:67
+msgid "Truncate templates"
+msgstr "Zkrátit seznam šablon"
+
+#: src/FacetType/ResourceTemplate.php:68
+msgid ""
+"Enter the number of templates to show on the select list when the page first"
+" loads. If the number of templates exceeds this number, the remainder will "
+"be hidden until the user clicks to show more. Enter nothing to show the "
+"entire list at all times."
+msgstr ""
+"Zadejte počet šablon, které se zobrazí v seznamu výběru při prvním načtení "
+"stránky. Pokud počet šablon tuto hodnotu překročí, zbytek bude skryt, dokud "
+"uživatel neklikne na zobrazení dalších. Ponechte prázdné, chcete-li vždy "
+"zobrazit celý seznam."
+
+#: src/FacetType/ResourceTemplate.php:86
+msgid "Select templates…"
+msgstr "Vyberte šablony…"
+
+#: src/FacetType/FullText.php:24
+msgid "Full-text"
+msgstr "Plnotextové vyhledávání"
+
+#: src/FacetType/ResourceClass.php:52
+msgid ""
+"Select the select type. For the \"single\" select type, users may choose "
+"only one class at a time via a list or dropdown menu. For the \"multiple\" "
+"select type, users may choose any number of classes at a time via a list."
+msgstr ""
+"Vyberte typ výběru. U typu „jednotlivý“ mohou uživatelé zvolit vždy jen "
+"jednu třídu ze seznamu nebo rozbalovací nabídky. U typu „vícenásobný“ mohou "
+"uživatelé zvolit libovolný počet tříd najednou ze seznamu."
+
+#: src/FacetType/ResourceClass.php:67
+msgid "Truncate classes"
+msgstr "Zkrátit seznam tříd"
+
+#: src/FacetType/ResourceClass.php:68
+msgid ""
+"Enter the number of classes to show on the select list when the page first "
+"loads. If the number of classes exceeds this number, the remainder will be "
+"hidden until the user clicks to show more. Enter nothing to show the entire "
+"list at all times."
+msgstr ""
+"Zadejte počet tříd, které se zobrazí v seznamu výběru při prvním načtení "
+"stránky. Pokud počet tříd tuto hodnotu překročí, zbytek bude skryt, dokud "
+"uživatel neklikne na zobrazení dalších. Ponechte prázdné, chcete-li vždy "
+"zobrazit celý seznam."
+
+#: src/FacetType/ResourceClass.php:86
+msgid "Select classes…"
+msgstr "Vyberte třídy…"
+
+#: src/FacetType/Value.php:65
+msgid "Is exactly"
+msgstr "Je přesně"
+
+#: src/FacetType/Value.php:66
+msgid "Is not exactly"
+msgstr "Není přesně"
+
+#: src/FacetType/Value.php:67
+msgid "Contains"
+msgstr "Obsahuje"
+
+#: src/FacetType/Value.php:68
+msgid "Does not contain"
+msgstr "Neobsahuje"
+
+#: src/FacetType/Value.php:69
+msgid "Is resource with ID"
+msgstr "Je zdroj s ID"
+
+#: src/FacetType/Value.php:70
+msgid "Is not resource with ID"
+msgstr "Není zdroj s ID"
+
+#: src/FacetType/Value.php:71
+msgid "Has any value"
+msgstr "Má libovolnou hodnotu"
+
+#: src/FacetType/Value.php:72
+msgid "Has no values"
+msgstr "Nemá žádné hodnoty"
+
+#: src/FacetType/Value.php:84
+msgid ""
+"Select the select type. For the \"single\" select type, users may choose "
+"only one value at a time via a list or dropdown menu. For the \"multiple\" "
+"select type, users may choose any number of values at a time via a list. For"
+" the special \"text input\" select type, users may input their own text."
+msgstr ""
+"Vyberte typ výběru. U typu „jednotlivý“ mohou uživatelé zvolit vždy jen "
+"jednu hodnotu ze seznamu nebo rozbalovací nabídky. U typu „vícenásobný“ "
+"mohou uživatelé zvolit libovolný počet hodnot najednou ze seznamu. U "
+"speciálního typu „textové pole“ mohou uživatelé zadat vlastní text."
+
+#: src/FacetType/Value.php:89
+msgid "Text input"
+msgstr "Textové pole"
+
+#: src/FacetType/Value.php:100
+msgid "Truncate values"
+msgstr "Zkrátit seznam hodnot"
+
+#: src/FacetType/Value.php:101
+msgid ""
+"Enter the number of values to show on the select list when the page first "
+"loads. If the number of values exceeds this number, the remainder will be "
+"hidden until the user clicks to show more. Enter nothing to show the entire "
+"list at all times."
+msgstr ""
+"Zadejte počet hodnot, které se zobrazí v seznamu výběru při prvním načtení "
+"stránky. Pokud počet hodnot tuto hodnotu překročí, zbytek bude skryt, dokud "
+"uživatel neklikne na zobrazení dalších. Ponechte prázdné, chcete-li vždy "
+"zobrazit celý seznam."
+
+#: src/Site/BlockLayout/FacetedBrowsePreview.php:23
+msgid "Faceted browse preview"
+msgstr "Náhled fazetového prohlížení"
+
+#: src/Site/BlockLayout/FacetedBrowsePreview.php:49
+msgid "Page category"
+msgstr "Kategorie stránky"
+
+#: src/Site/BlockLayout/FacetedBrowsePreview.php:50
+msgid "Select one…"
+msgstr "Vyberte jednu možnost…"
+
+#: src/Site/NavigationLink/FacetedBrowse.php:13 Module.php:194
+msgid "Faceted browse"
+msgstr "Fazetové prohlížení"
+
+#: src/Controller/SiteAdmin/PageController.php:44
+msgid "Page successfully added. Add categories below."
+msgstr "Stránka byla úspěšně přidána. Níže přidejte kategorie."
+
+#: src/Controller/SiteAdmin/PageController.php:83
+#, php-format
+msgid "Page successfully edited. %s"
+msgstr "Stránka byla úspěšně upravena. %s"
+
+#: src/Controller/SiteAdmin/PageController.php:124
+msgid "Page successfully deleted."
+msgstr "Stránka byla úspěšně smazána."
+
+#: src/Controller/SiteAdmin/CategoryController.php:44
+msgid "Category successfully added."
+msgstr "Kategorie byla úspěšně přidána."
+
+#: src/Controller/SiteAdmin/CategoryController.php:97
+msgid "Category successfully edited."
+msgstr "Kategorie byla úspěšně upravena."
+
+#: src/Controller/SiteAdmin/CategoryController.php:134
+msgid "Category successfully deleted."
+msgstr "Kategorie byla úspěšně smazána."
+
+#: src/Form/FacetForm.php:22
+msgid "Facet name"
+msgstr "Název fazety"
+
+#: src/Form/FacetForm.php:33
+msgid "Set facet"
+msgstr "Nastavit fazetu"
+
+#: src/Form/PageForm.php:19
+msgid "Enter the title of this page."
+msgstr "Zadejte název této stránky."
+
+#: src/Form/PageForm.php:45
+msgid "Select the type of resources to browse."
+msgstr "Vyberte typ zdrojů k prohlížení."
+
+#: src/Form/PageForm.php:57
+msgid "Thumbnail type"
+msgstr "Typ náhledu"
+
+#: src/Form/PageForm.php:58
+msgid "Select the type of thumbnail images to render on the page."
+msgstr ""
+"Vyberte typ náhledových obrázků, které se mají na stránce vykreslovat."
+
+#: src/Form/ColumnForm.php:22
+msgid "Column name"
+msgstr "Název sloupce"
+
+#: src/Form/ColumnForm.php:33
+msgid "Exclude sort by"
+msgstr "Vyloučit z řazení podle"
+
+#: src/Form/CategoryForm.php:24
+msgid ""
+"Enter the name of this category. A category is a logical grouping of "
+"resources that can be described using faceted classification."
+msgstr ""
+"Zadejte název této kategorie. Kategorie je logické seskupení zdrojů, které "
+"lze popsat pomocí fazetové klasifikace."
+
+#: src/Form/CategoryForm.php:36
+msgid ""
+"Configure the logical grouping of resources that make up this category. No "
+"query means all site resources."
+msgstr ""
+"Nastavte logické seskupení zdrojů tvořících tuto kategorii. Bez dotazu jsou "
+"zahrnuty všechny zdroje webu."
+
+#: src/Form/CategoryForm.php:63
+msgid "Default sort by"
+msgstr "Výchozí řazení podle"
+
+#: src/Form/CategoryForm.php:88
+msgid "Helper text"
+msgstr "Pomocný text"
+
+#: src/Form/CategoryForm.php:89
+msgid ""
+"Enter text to be displayed to the user on the category sidebar. Here you can"
+" add short instructions, a link to instructions, etc. Enter nothing to have "
+"no helper text."
+msgstr ""
+"Zadejte text, který se uživateli zobrazí v postranním panelu kategorie. "
+"Můžete sem přidat stručné pokyny, odkaz na návod apod. Ponechte prázdné, "
+"pokud nechcete žádný pomocný text."
+
+#: src/Form/CategoryForm.php:100
+msgid "Helper text button label"
+msgstr "Popisek tlačítka pomocného textu"
+
+#: src/Form/CategoryForm.php:101
+msgid ""
+"Enter the label of the button the user will click to toggle the helper text."
+" Enter nothing for the default label: \"Instructions\"."
+msgstr ""
+"Zadejte popisek tlačítka, na které uživatel klikne pro zobrazení či skrytí "
+"pomocného textu. Ponechte prázdné pro výchozí popisek: „Pokyny“."
+
+#: src/Form/CategoryForm.php:112
+msgid "Value facet mode"
+msgstr "Režim fazety hodnoty"
+
+#: src/Form/CategoryForm.php:113
+msgid ""
+"For Value facets, choose whether the user will match all selected values or "
+"match any selected values. Note that this will apply to every Value facet in"
+" this category."
+msgstr ""
+"Pro fazety hodnot zvolte, zda se výsledky mají shodovat se všemi vybranými "
+"hodnotami, nebo s libovolnou vybranou hodnotou. Toto nastavení se použije "
+"pro každou fazetu hodnoty v této kategorii."
+
+#: src/Form/CategoryForm.php:115
+msgid "Match all"
+msgstr "Shoda se všemi"
+
+#: src/Form/CategoryForm.php:116
+msgid "Match any"
+msgstr "Shoda s libovolnou"
+
+#: src/Form/CategoryForm.php:128
+msgid "Add a facet…"
+msgstr "Přidat fazetu…"
+
+#: src/Entity/FacetedBrowsePage.php:25
+msgid "Square"
+msgstr "Čtvercový"
+
+#: config/module.config.php:98
+msgid "A facet must have a name."
+msgstr "Fazeta musí mít název."
+
+#: config/module.config.php:99
+msgid "A column must have a name."
+msgstr "Sloupec musí mít název."
+
+#: config/module.config.php:100
+msgid "A column must have a property."
+msgstr "Sloupec musí mít přiřazenu vlastnost."
+
+#: config/module.config.php:101
+msgid "Error fetching browse markup."
+msgstr "Chyba při načítání HTML kódu prohlížení."
+
+#: config/module.config.php:102
+msgid "Error fetching facet markup."
+msgstr "Chyba při načítání HTML kódu fazet."
+
+#: config/module.config.php:103
+msgid "Error fetching category markup."
+msgstr "Chyba při načítání HTML kódu kategorií."
+
+#: config/module.config.php:104
+msgid "Cannot show all. The result set is likely too large."
+msgstr "Nelze zobrazit vše. Sada výsledků je pravděpodobně příliš velká."
+
+#: config/module.config.php:105
+msgid "Loading results…"
+msgstr "Načítání výsledků…"
+
+#: Module.php:198
+msgid "Sitewide search category"
+msgstr "Kategorie pro celowebové vyhledávání"
+
+#: Module.php:199
+msgid ""
+"Select a category to use for the sitewide, full-text search. Note that the "
+"category must contain a full-text facet."
+msgstr ""
+"Vyberte kategorii, která se použije pro celowebové plnotextové vyhledávání. "
+"Kategorie musí obsahovat fazetu plnotextového vyhledávání."
+
+#: Module.php:201
+msgid "Select a category"
+msgstr "Vyberte kategorii"

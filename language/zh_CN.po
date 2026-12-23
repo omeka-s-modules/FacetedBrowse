@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 12:35-0500\n"
+"POT-Creation-Date: 2026-12-23 18:06-0500\n"
 "PO-Revision-Date: 2021-04-26 01:55+0000\n"
 "Last-Translator: Hong Zhang <zhangh@unlv.nevada.edu>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/omeka/teams/14184/zh_CN/)\n"
@@ -294,15 +294,15 @@ msgstr "页面必须有一个网站"
 msgid "A page must have a title"
 msgstr "页面必须有一个标题"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:169
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:171
 msgid "A category must have a site"
 msgstr "类别必须有一个网站"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:172
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:174
 msgid "A category must have a name"
 msgstr "类别必须有一个名字"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:175
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:177
 msgid "A category must have a query"
 msgstr "类别必须有一个查询"
 

@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2026
+# Jim Safley <jimsafley@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 12:35-0500\n"
+"POT-Creation-Date: 2026-12-23 18:06-0500\n"
 "PO-Revision-Date: 2021-04-26 01:55+0000\n"
-"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2026\n"
+"Last-Translator: Jim Safley <jimsafley@gmail.com>, 2026\n"
 "Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -307,15 +308,15 @@ msgstr "La pàgina ha de pertànyer a un lloc"
 msgid "A page must have a title"
 msgstr "Cal un títol per a la pàgina"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:169
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:171
 msgid "A category must have a site"
 msgstr "La categoria ha de pertànyer a un lloc"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:172
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:174
 msgid "A category must have a name"
 msgstr "La categoria ha de tenir un nom"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:175
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:177
 msgid "A category must have a query"
 msgstr "La categoria ha de tenir una consulta"
 

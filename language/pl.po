@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 12:35-0500\n"
+"POT-Creation-Date: 2026-12-23 18:06-0500\n"
 "PO-Revision-Date: 2021-04-26 01:55+0000\n"
 "Last-Translator: Tomasz Sopylo <tomasz@sopylo.pl>, 2026\n"
 "Language-Team: Polish (https://app.transifex.com/omeka/teams/14184/pl/)\n"
@@ -56,13 +56,6 @@ msgid ""
 "<li>\"Has any value\": enter the property ID followed by any value (usually the property label), separated by a single space.</li>\n"
 "</ul>"
 msgstr ""
-"<p>Wprowadź wartości, oddzielając je nowymi liniami. Format każdej wartości zależy od typu zapytania:</p>\n"
-"<ul>\n"
-"<li>\"Jest dokładnie\": wprowadź wartość, która jest dokładnym dopasowaniem do wartości właściwości.</li>\n"
-"<li>\"Zawiera\": wprowadź wartość, która pasuje do dowolnej części wartości właściwości.</li>\n"
-"<li>\"Jest zasobem z ID\": wprowadź ID zasobu, a następnie dowolną wartość (zwykle tytuł zasobu), oddzielając je pojedynczą spacją.</li>\n"
-"<li>\"Ma dowolną wartość\": wprowadź ID właściwości, a następnie dowolną wartość (zwykle etykietę właściwości), oddzielając je pojedynczą spacją.</li>\n"
-"</ul>"
 
 #: view-overrides/common/search-form.phtml:24
 msgid "Enter a search term"
@@ -303,15 +296,15 @@ msgstr "Strona musi mieć witrynę"
 msgid "A page must have a title"
 msgstr "Strona musi mieć tytuł"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:169
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:171
 msgid "A category must have a site"
 msgstr "Kategoria musi mieć witrynę"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:172
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:174
 msgid "A category must have a name"
 msgstr "Kategoria musi mieć nazwę"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:175
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:177
 msgid "A category must have a query"
 msgstr "Kategoria musi mieć zapytanie"
 

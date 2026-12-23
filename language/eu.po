@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 12:35-0500\n"
+"POT-Creation-Date: 2026-12-23 18:06-0500\n"
 "PO-Revision-Date: 2021-04-26 01:55+0000\n"
 "Last-Translator: Iametza Interaktiboa, 2024\n"
 "Language-Team: Basque (https://app.transifex.com/omeka/teams/14184/eu/)\n"
@@ -296,15 +296,15 @@ msgstr "Orriak atari bat izan behar du"
 msgid "A page must have a title"
 msgstr "Orriak izen bat izan behar du"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:169
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:171
 msgid "A category must have a site"
 msgstr "Kategoriak atari bat izan behar du"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:172
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:174
 msgid "A category must have a name"
 msgstr "Kategoriak izen bat izan behar du"
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:175
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:177
 msgid "A category must have a query"
 msgstr "Kategoriak kontsulta bat izan behar du"
 

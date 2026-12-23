@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 12:35-0500\n"
+"POT-Creation-Date: 2026-12-23 18:06-0500\n"
 "PO-Revision-Date: 2021-04-26 01:55+0000\n"
 "Last-Translator: Pols12 <poltron54@gmail.com>, 2021\n"
 "Language-Team: French (https://app.transifex.com/omeka/teams/14184/fr/)\n"
@@ -294,15 +294,15 @@ msgstr "Une page doit avoir un site."
 msgid "A page must have a title"
 msgstr "Une page doit avoir un titre."
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:169
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:171
 msgid "A category must have a site"
 msgstr "Une catégorie doit avoir un site."
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:172
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:174
 msgid "A category must have a name"
 msgstr "Une catégorie doit avoir un nom."
 
-#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:175
+#: src/Api/Adapter/FacetedBrowseCategoryAdapter.php:177
 msgid "A category must have a query"
 msgstr "Une catégorie doit avoir une requête."
 
